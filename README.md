@@ -1,5 +1,7 @@
 # Denoise Machine X
 
+Denoise Machine X is an open-source C++ repository with denoising filters. It is separate from the Denoise Machine product. The product site is [denoisemachine.com](https://denoisemachine.com).
+
 [![Linux build and test](https://github.com/ginzburg-dev/denoise-machine-x/actions/workflows/linux_build_and_test.yaml/badge.svg?branch=main)](https://github.com/ginzburg-dev/denoise-machine-x/actions/workflows/linux_build_and_test.yaml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
